@@ -1,0 +1,2 @@
+{"question": "What is this project about?", "expected_answer": "It demonstrates an end-to-end Retrieval Augmented Generation workflow using local tools, including ingestion, chunking, embeddings, vector search, prompting, and LLM response.", "expected_sources": ["synthetic_project_overview"]}
+{"question": "Which vector database does the starter use?", "expected_answer": "It uses Qdrant as the vector database, run locally via Docker.", "expected_sources": ["synthetic_tools"]}

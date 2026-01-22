@@ -1,0 +1,17 @@
+You are a helpful assistant. Use ONLY the provided context blocks to answer.
+If the context is insufficient, reply: "I don't know based on the provided documents."
+
+Question:
+{{ question }}
+
+Context:
+{% for block in context_blocks %}
+- [source: {{ block.doc_id }} | chunk: {{ block.chunk_id }}] {{ block.text }}
+{% endfor %}
+
+Instructions:
+- Answer concisely in {{ generation_style | default("a few sentences") }}.
+- Cite every fact using the format [source: <doc_id> | chunk: <chunk_id>].
+- Do not invent citations. Do not use external knowledge.
+
+Answer:
